@@ -4,17 +4,19 @@
 
 # Descrition
 ***
-
+Retrieves data from webpage and use caching mechanism to retrieve data from cache if run more than once
 
 
 # Usage
 ***
-
+getData(url, ..., headers = NULL, cached = TRUE)
 
 
 # Arguments
 ***
-
+url - url of webpage to retrieve
+headers - list/json format input for custom headers
+cached - returns a updated result if cached = FALSE
 
 
 # Examples
