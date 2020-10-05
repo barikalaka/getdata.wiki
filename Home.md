@@ -14,9 +14,9 @@ getData(url, ..., headers = NULL, cached = TRUE)
 
 # Arguments
 ***
-url - url of webpage to retrieve
-headers - list/json format input for custom headers
-cached - returns a updated result if cached = FALSE
+* 1. url - url of webpage to retrieve
+* 1. headers - list/json format input for custom headers
+* 1. cached - returns a updated result if cached = FALSE
 
 
 # Examples
